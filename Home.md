@@ -1,1 +1,1 @@
-Welcome to the optimizedcooking wiki!
+Welcome to optimized cooking, collection of recipes which produce good quality results with minimal efforts. When I started cooking few years ago, I realized that many recipes only different by small details, and it is easy to make different dishes using the same techniques. 
