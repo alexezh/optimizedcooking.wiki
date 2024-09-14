@@ -2,12 +2,15 @@ Welcome to optimized cooking, collection of recipes which produce good quality r
 
 # Salads
 [[Green salad]]
+
 [[Arugula salad]]
 
 # Steaks
 [[Momofuku steak]]
+
 [[Brazilian steak]]
 
 # Misc
 [[Chimichurri]]
+
 [[Babaganush]]
