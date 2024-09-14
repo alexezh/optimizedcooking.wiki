@@ -1,0 +1,1 @@
+One of the first dishes I learned outside the "common" recipes. The original recipe can be found in Momofuku book or [here](https://waterfallsandcaribous.com/recipes-not-india/momofuku-pan-roasted-dry-aged-rib-eye/). The idea is to cook stake in cast iron skillet in over and then baste it with butter and spices. The process works for all kind of steaks.
