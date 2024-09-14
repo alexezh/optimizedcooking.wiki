@@ -20,3 +20,6 @@ Welcome to optimized cooking, the collection of recipes which produce good quali
 [[Chimichurri]]
 
 [[Babaganush]]
+
+# Deserts
+[[Hot chocolate]]
