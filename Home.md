@@ -13,6 +13,9 @@ Welcome to optimized cooking, the collection of recipes which produce good quali
 # Poultry
 [[Chicken Marbella]]
 
+# Dutch oven
+[[Stew]]
+
 # Misc
 [[Chimichurri]]
 
