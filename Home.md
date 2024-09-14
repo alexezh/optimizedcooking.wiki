@@ -10,6 +10,9 @@ Welcome to optimized cooking, collection of recipes which produce good quality r
 
 [[Brazilian steak]]
 
+# Poultry
+[[Chicken Marbella]]
+
 # Misc
 [[Chimichurri]]
 
