@@ -3,6 +3,8 @@
 
 [[Arugula salad]]
 
+[[Kale salad]]
+
 # Appetizers
 [[Grilled oysters]]
 
