@@ -20,6 +20,10 @@
 
 [[Crispy Chicken Wings]]
 
+[[Chicken curry]]
+
+[[Chicken mole]]
+
 # Beef
 [[Momofuku steak]]
 
