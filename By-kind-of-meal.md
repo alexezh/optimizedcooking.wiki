@@ -25,6 +25,9 @@
 
 [[Barbeque beef ribs]]
 
+# From the sea
+[[Gefilte fish]]
+
 # Soup
 [[Stew]]
 
