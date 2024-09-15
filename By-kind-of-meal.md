@@ -6,10 +6,10 @@
 # Appetizers
 [[Grilled oysters]]
 
-[[Babaganush]]
+[[Baba ganoush]]
 
 # Main
-## Poultery
+## Poultry
 [[Chicken Marbella]]
 
 [[Pan seared Duck Breast]]
