@@ -23,4 +23,6 @@ Instead of winds, you can use chicken legs. They have more meat and as a result 
 * If source not spicy, add sriracha
 
 # Cooking
-Mix baking powder and paprika in a bowl. Add chicken to the bowl
+Mix baking powder, paprika, salt, pepper in a small bowl. Place chicken into large bowl. Sprinkle some mix over, toss to coat. Continue until the mix is gone. Chicken should look dry at this point.
+
+Preheat oven to 425F.  
