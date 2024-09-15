@@ -3,7 +3,7 @@
 
 [[Arugula salad]]
 
-[[Babaganush]]
+[[Baba ganoush]]
 
 [[Chimichurri]]
 
