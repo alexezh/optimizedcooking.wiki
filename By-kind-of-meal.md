@@ -8,26 +8,34 @@
 
 [[Babaganush]]
 
-
-# Cast iron pan
+# Main
+## Poultery
 [[Chicken Marbella]]
 
 [[Pan seared Duck Breast]]
 
-[[Momofuku steak]]
+[[Crispy Chicken Wings]]
 
-# From the grill
-[[Grilled asparagus and carrots]]
+# Beef
+[[Momofuku steak]]
 
 [[Brazilian steak]]
 
-# Oven
+[[Lamb shank]]
+
+[[Barbeque beef ribs]]
+
+# Soup
 [[Stew]]
 
-[[Crispy Chicken Wings]]
+# Sides
+[[Grilled asparagus and carrots]]
 
-# Misc
 [[Chimichurri]]
 
 # Deserts
 [[Hot chocolate]]
+
+[[Ice cream with fried figs]]
+
+[[Ice cream with fried cherries]]
