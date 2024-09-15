@@ -35,6 +35,9 @@
 
 [[Grilled asparagus and carrots]]
 
+# Misc
+[[Leek vinaigrette]]
+
 # Deserts
 [[Hot chocolate]]
 
