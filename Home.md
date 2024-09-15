@@ -11,23 +11,22 @@ Welcome to optimized cooking, the collection of recipes which produce good quali
 [[Babaganush]]
 
 
-# Steaks
-[[Momofuku steak]]
-
-[[Brazilian steak]]
-
-# Poultry
+# Cast iron pan
 [[Chicken Marbella]]
 
 [[Pan seared Duck Breast]]
 
-[[Crispy Chicken Wings]]
+[[Momofuku steak]]
 
-# Side dishes
+# From the grill
 [[Grilled asparagus and carrots]]
 
-# Dutch oven
+[[Brazilian steak]]
+
+# Oven
 [[Stew]]
+
+[[Crispy Chicken Wings]]
 
 # Misc
 [[Chimichurri]]
