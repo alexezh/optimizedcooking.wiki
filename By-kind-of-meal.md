@@ -10,7 +10,7 @@
 
 [[Baba ganoush]]
 
-[[Leak vinaigrette]]
+[[Leek vinaigrette]]
 
 # Main
 ## Poultry
