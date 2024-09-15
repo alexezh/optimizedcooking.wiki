@@ -5,6 +5,12 @@ Welcome to optimized cooking, the collection of recipes which produce good quali
 
 [[Arugula salad]]
 
+# Appetizers
+[[Grilled oysters]]
+
+[[Babaganush]]
+
+
 # Steaks
 [[Momofuku steak]]
 
@@ -17,13 +23,14 @@ Welcome to optimized cooking, the collection of recipes which produce good quali
 
 [[Crispy Chicken Wings]]
 
+# Side dishes
+[[Grilled asparagus and carrots]]
+
 # Dutch oven
 [[Stew]]
 
 # Misc
 [[Chimichurri]]
-
-[[Babaganush]]
 
 # Deserts
 [[Hot chocolate]]
