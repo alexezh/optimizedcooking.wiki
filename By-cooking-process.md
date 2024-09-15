@@ -1,1 +1,41 @@
-.
+# Chop and mince
+[[Green salad]]
+
+[[Arugula salad]]
+
+[[Babaganush]]
+
+[[Chimichurri]]
+
+# Cast iron pan
+[[Chicken Marbella]]
+
+[[Pan seared Duck Breast]]
+
+[[Gefilte fish]]
+
+# Oven
+
+[[Lamb shank]]
+
+[[Barbeque beef ribs]]
+
+[[Crispy Chicken Wings]]
+
+[[Stew]]
+
+# Grill
+[[Momofuku steak]]
+
+[[Brazilian steak]]
+
+[[Grilled oysters]]
+
+[[Grilled asparagus and carrots]]
+
+# Deserts
+[[Hot chocolate]]
+
+[[Ice cream with fried figs]]
+
+[[Ice cream with fried cherries]]
