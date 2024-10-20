@@ -1,0 +1,10 @@
+# Ingredients
+* Eggplant (2 big, about 2 pounds)
+* Tahini paste (1 cup)
+* Paprika (1-3 tsp)
+* Cumin (1-3 tsp)
+* Garlic (4-6 cloves)
+* Lemon juice (1-2 lemon)
+
+# Preparation
+Bake eggplants in oven at 375F for 1 hour. Let it cool down. Put eggplant in a colander, open and train juice. Peel off and discard the skin. move the rest to a bowl. Add tahini paste, cumin, paprika and salt. Mix with a fork or a mixer. I prefer fork as it creates more texture. Add lemon juice. I usually start with 1 lemon and add second by small portions until I like the taste. Let it sit in refrigerator for at least few hours before serving. 
