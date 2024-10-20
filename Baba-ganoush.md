@@ -9,4 +9,4 @@
 # Preparation
 Bake eggplants in oven at 375F for 1 hour. Let it cool down. Put eggplant in a colander, open and drain juices. Peel off and discard the skin. move the rest to a bowl. Add tahini paste. Add minced garlic. Add cumin, paprika and salt. The exact quantity of spices depends on preferences; I like cumin, so I use it a lot. 
 
-Mix with a fork or a mixer. I prefer fork as it creates better texture. Add lemon juice. I usually start with 1 lemon and add the second lemon by small increments until I like the taste. Let it sit in refrigerator for at least few hours before serving. 
+Mix with a fork or a mixer. I prefer using a fork as it creates better texture. Add lemon juice. I usually start with one lemon and add the second lemon by small increments until I like the taste. Let it sit in a refrigerator for at least few hours before serving. 
