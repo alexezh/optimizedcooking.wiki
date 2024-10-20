@@ -44,8 +44,6 @@
 
 [[Chimichurri]]
 
-[[Baba ganush]]
-
 # Deserts
 [[Hot chocolate]]
 
