@@ -1,4 +1,4 @@
-Another discovery from [Burrowing Owl Winery](https://burrowingowlwine.ca/the-restaurant/the-menu/) in Osoyoos, BC. After trying their asparagus, I realized that I've been cooking asparagus wrong all the time. Usually, I cooked it for ~12 minutes in over or on grill. But when asparagus is fresh, it tastes way better when cooked for 4-5 min. Another discovery from Boston was grilled carrots, so the final recipe is:
+Another discovery from [Burrowing Owl Winery](https://burrowingowlwine.ca/the-restaurant/the-menu/) in Osoyoos, BC. After trying their asparagus, I realized that I've been cooking asparagus wrong all the time. Usually, I cooked it for ~12 minutes in the oven or on the grill. But when asparagus is fresh, it tastes way better when cooked for 4-5 min. Another discovery from Boston was grilled carrots, so the final recipe is:
 
 # Ingredients
 * Asparagus
