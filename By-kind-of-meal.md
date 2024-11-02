@@ -35,6 +35,7 @@
 
 # From the sea
 [[Gefilte fish]]
+[[Paila Marina Chilean Seafood Soup]]
 
 # Soup
 [[Stew]]
