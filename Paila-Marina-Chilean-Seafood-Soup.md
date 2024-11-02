@@ -1,6 +1,6 @@
 In Breaking Bad season 3, Gus is cooking stew. The first entry from Google search did not make any sense as it only had fish and no vegetables, while in the show Gus is clearly cutting peppers. Further research showed that he was cooking Paila Marina which is a very common dish with a lot of variations.
 
-All recipes I've seen call for using fish or vegetable stock. I used vegetable stock on the first attempt, the result was fine, but broth did not have much flavor by itself, and it was too lean. It is probably better to use fish broth or make homemade broth. 
+All recipes I've seen call for using fish or vegetable stock. I used vegetable stock on the first attempt. The result was fine, but broth did not have much flavor by itself, and it was too lean. It is probably better to use fish broth or make homemade broth. 
 
 # Ingredients
 * Fish broth
