@@ -38,6 +38,8 @@
 # Misc
 [[Leek vinaigrette]]
 
+[[Paila Marina Chilean Seafood Soup]]
+
 # Deserts
 [[Hot chocolate]]
 
