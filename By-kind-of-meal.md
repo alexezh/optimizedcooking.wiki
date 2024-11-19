@@ -38,6 +38,8 @@
 
 [[Paila Marina Chilean Seafood Soup]]
 
+[[Mahi Mahi in Lemon Garlic Sauce]]
+
 # Soup
 [[Stew]]
 
