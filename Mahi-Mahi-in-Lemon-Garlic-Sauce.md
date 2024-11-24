@@ -1,3 +1,4 @@
+Baked mahi mahi is bit dry by itself compared to baked salmon, which is exactly the thing why people invented sauces. The sauce below is heavy cream based which is exactly what is needed. 
 
 # Ingredients
 ## Fish
@@ -16,4 +17,6 @@
 * 2 tablespoons lemon juice 
 
 # Preparation
-Fish can be either fried on skillet or baked. If 
+Fish can be either pan fried or baked. If frying, do it first and use the same pan for making sauce. Cooking time depends on the method, when baking in air fryer, it takes ~12 minutes at 425F. 
+
+To prepare sauce. Sauté onion, garlic and spices for 3-4 minutes. Mix broth, heavy cream and cornstarch in a bowl and whisk. Add mix to the pan and boil until sauce thickens.  
