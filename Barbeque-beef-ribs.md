@@ -1,4 +1,4 @@
-The original recipe was for pork ribs, works great for beef back ribs. I tried Wagyu ribs from Costco and did not like them. They ended up way to fatty. 
+The original recipe was for pork ribs, works great for beef back ribs. I tried Wagyu ribs from Costco and did not like them as they ended up way to fatty.
 
 # Ingredients
 * Beef back ribs
