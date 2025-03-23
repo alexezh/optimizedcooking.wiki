@@ -5,6 +5,8 @@
 
 [[Kale salad]]
 
+[[Radish and capers salad]]
+
 # Appetizers
 [[Grilled oysters]]
 
