@@ -26,6 +26,10 @@
 
 [[Stew]]
 
+[[Roasted Duck]]
+
+[[Beef chili]] 
+
 # Grill
 [[Momofuku steak]]
 
