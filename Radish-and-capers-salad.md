@@ -9,4 +9,4 @@ Radish, capers and mustard create unique taste.
 * Olive oil
 
 # Preparation
-Shred radish on grater. Cut lettuce and cucumber. Mix all ingredients together; add capers. In a small bowl, mix olive oil and mustard. Add to the mix
+Shred radish, chop lettuce and cucumber. Toss with capers. Whisk olive oil and mustard, then mix everything together.
