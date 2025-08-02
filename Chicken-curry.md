@@ -1,7 +1,7 @@
 Non-dairy version using coconut milk.
 Note on cooking: In many recipes, chicken and sauce are cooked separately and only mixed at the end. To me, that feels like too much work — and it’s tricky to get the meat truly tender.
 Pressure cooker versions make the meat tender but often leave the sauce too watery.
-So I landed on braising: slow cooking everything together in one pan.
+So I settled on braising everything together in one pan — minimal effort for maximum flavor.
 
 # Ingredients
 * 2 lbs chicken thighs (breast or mix works too)
