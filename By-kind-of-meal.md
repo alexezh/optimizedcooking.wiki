@@ -36,7 +36,7 @@
 
 [[Chicken mole]]
 
-# Beef
+# Meat
 [[Momofuku steak]]
 
 [[Brazilian steak]]
