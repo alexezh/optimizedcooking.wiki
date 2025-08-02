@@ -5,9 +5,17 @@
 
 [[Kale salad]]
 
+[[Asparagus salad]]
+
+[[Microgreens salad]]
+
+[[Radish and capers salad]]
+
 [[Baba ganoush]]
 
 [[Chimichurri]]
+
+[[Ajapsandali]]
 
 # Cast iron pan
 [[Chicken Marbella]]
@@ -15,6 +23,8 @@
 [[Pan seared Duck Breast]]
 
 [[Gefilte fish]]
+
+[[Sauté meat]]
 
 # Oven
 
@@ -28,12 +38,22 @@
 
 [[Roasted Duck]]
 
-[[Beef chili]] 
+[[Beef chili]]
+
+[[Chicken curry]]
+
+[[Deconstructed Turkey Marbella]] 
 
 # Grill
 [[Momofuku steak]]
 
 [[Brazilian steak]]
+
+[[Picanha steak]]
+
+[[Tri-Tip Steak Bites]]
+
+[[Wagu flank steak coffee rub]]
 
 [[Grilled oysters]]
 
@@ -43,6 +63,8 @@
 [[Leek vinaigrette]]
 
 [[Paila Marina Chilean Seafood Soup]]
+
+[[Mahi Mahi in Lemon Garlic Sauce]]
 
 # Deserts
 [[Hot chocolate]]

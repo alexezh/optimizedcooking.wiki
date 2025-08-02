@@ -5,6 +5,10 @@
 
 [[Kale salad]]
 
+[[Asparagus salad]]
+
+[[Microgreens salad]]
+
 [[Radish and capers salad]]
 
 # Appetizers
@@ -14,6 +18,8 @@
 
 [[Leek vinaigrette]]
 
+[[Ajapsandali]]
+
 # Main
 ## Poultry
 [[Chicken Marbella]]
@@ -21,6 +27,8 @@
 [[Deconstructed Turkey Marbella]]
 
 [[Pan seared Duck Breast]]
+
+[[Roasted Duck]]
 
 [[Crispy Chicken Wings]]
 
@@ -32,6 +40,14 @@
 [[Momofuku steak]]
 
 [[Brazilian steak]]
+
+[[Picanha steak]]
+
+[[Tri-Tip Steak Bites]]
+
+[[Wagu flank steak coffee rub]]
+
+[[Sauté meat]]
 
 [[Lamb shank]]
 
@@ -52,7 +68,7 @@
 
 [[Chimichurri]]
 
-# Deserts
+# Desserts
 [[Hot chocolate]]
 
 [[Ice cream with fried figs]]
