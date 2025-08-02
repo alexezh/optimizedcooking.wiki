@@ -1,4 +1,4 @@
-Inspired by [Radish-and-capers-salad]
+Inspired by [Radish-and-capers-salad] and [Grilled-asparagus-and-carrots]
 
 # Ingredients
 * Asparagus
