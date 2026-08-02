@@ -4,13 +4,124 @@ As generative AI has proliferated, finding a straightforward recipe online has b
 
 The aim of the Optimized Cooking project is to provide a diverse selection of simple, efficient recipes, offering variety without the hassle.
 
-The recipes organized in two ways
+# Last recipes
 
-* [By kind of meal](https://github.com/alexezh/optimizedcooking/wiki/By-kind-of-meal) 
-* [By cooking process](https://github.com/alexezh/optimizedcooking/wiki/By-cooking-process)
+[[Chicken tahini]]
 
+[[Beef liver bulgogi]]
 
+[[Beef stir fry]]
 
+[[Kebab ginger]]
 
+[[Arugula and mustard salad]]
 
+[[Beed brisket]]
 
+[[Ajapsandali]]
+
+[[Chicken curry]]
+
+[[Tri-Tip Steak Bites]]
+
+[[Asparagus salad]]
+
+# Recipes by type
+
+## Salads
+
+[[Green salad]]
+
+[[Arugula salad]]
+
+[[Arugula and mustard salad]]
+
+[[Kale salad]]
+
+[[Asparagus salad]]
+
+[[Microgreens salad]]
+
+[[Radish and capers salad]]
+
+## Appetizers
+
+[[Grilled oysters]]
+
+[[Baba ganoush]]
+
+[[Leek vinaigrette]]
+
+[[Ajapsandali]]
+
+## Main
+
+### Poultry
+
+[[Chicken Marbella]]
+
+[[Deconstructed Turkey Marbella]]
+
+[[Pan seared Duck Breast]]
+
+[[Roasted Duck]]
+
+[[Crispy Chicken Wings]]
+
+[[Chicken curry]]
+
+[[Chicken mole]]
+
+[[Chicken tahini]]
+
+### Meat
+
+[[Momofuku steak]]
+
+[[Brazilian steak]]
+
+[[Picanha steak]]
+
+[[Tri-Tip Steak Bites]]
+
+[[Wagu flank steak coffee rub]]
+
+[[Sauté meat]]
+
+[[Lamb shank]]
+
+[[Barbeque beef ribs]]
+
+[[Beed brisket]]
+
+[[Kebab ginger]]
+
+[[Beef liver bulgogi]]
+
+[[Beef stir fry]]
+
+### From the sea
+
+[[Gefilte fish]]
+
+[[Paila Marina Chilean Seafood Soup]]
+
+[[Mahi Mahi in Lemon Garlic Sauce]]
+
+## Soup
+
+[[Stew]]
+
+## Sides
+
+[[Grilled asparagus and carrots]]
+
+[[Chimichurri]]
+
+## Desserts
+
+[[Hot chocolate]]
+
+[[Ice cream with fried figs]]
+
+[[Ice cream with fried cherries]]
