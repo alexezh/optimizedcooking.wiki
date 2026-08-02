@@ -104,6 +104,8 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 
 [[Beef tongue]]
 
+[[Stew]]
+
 ### From the sea
 
 [[Gefilte fish]]
@@ -111,10 +113,6 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 [[Paila Marina Chilean Seafood Soup]]
 
 [[Mahi Mahi in Lemon Garlic Sauce]]
-
-## Soup
-
-[[Stew]]
 
 ## Sides
 
