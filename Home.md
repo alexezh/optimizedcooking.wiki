@@ -6,6 +6,10 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 
 # Last recipes
 
+[[Beef tongue]]
+
+[[Chimichurri]]
+
 [[Chicken tahini]]
 
 [[Beef liver bulgogi]]
@@ -21,10 +25,6 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 [[Ajapsandali]]
 
 [[Chicken curry]]
-
-[[Tri-Tip Steak Bites]]
-
-[[Asparagus salad]]
 
 # Recipes by type
 
@@ -99,6 +99,8 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 [[Beef liver bulgogi]]
 
 [[Beef stir fry]]
+
+[[Beef tongue]]
 
 ### From the sea
 
