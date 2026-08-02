@@ -6,6 +6,10 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 
 # Last recipes
 
+[[Roasted celery root]]
+
+[[Hakurei turnip salad]]
+
 [[Beef tongue]]
 
 [[Chimichurri]]
@@ -21,10 +25,6 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 [[Arugula and mustard salad]]
 
 [[Beed brisket]]
-
-[[Ajapsandali]]
-
-[[Chicken curry]]
 
 # Recipes by type
 
@@ -43,6 +43,8 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 [[Microgreens salad]]
 
 [[Radish and capers salad]]
+
+[[Hakurei turnip salad]]
 
 ## Appetizers
 
@@ -119,6 +121,8 @@ The aim of the Optimized Cooking project is to provide a diverse selection of si
 [[Grilled asparagus and carrots]]
 
 [[Chimichurri]]
+
+[[Roasted celery root]]
 
 ## Desserts
 
